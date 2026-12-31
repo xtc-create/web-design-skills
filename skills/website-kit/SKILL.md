@@ -6,7 +6,7 @@ license: MIT
 
 # Website kit
 
-Nine skills, one job each. This one says who goes when, and who wins when two disagree.
+Ten skills, one job each. This one says who goes when, and who wins when two disagree.
 
 ## Before you start
 
@@ -20,6 +20,7 @@ Read the project: framework, installed libraries, existing colours, fonts and co
 4. **Motion.** Choose one moment that deserves it, usually the first screen. Only words move: `kinetic-type`. Scrolling scenes, pinned sections or GSAP already in the project: `motion-design-toolkit`. Then small feedback on buttons, menus and forms. Then stop.
 5. **3D: `img2threejs`.** Only when the page is about an object and there is a photo of it. The procedural mode is free. Ask before the textured mode, because it uses a paid service.
 6. **Check.** `web-design-guidelines` on every file you changed, `interface-feel` on the running page. Fix what they find, then `impeccable polish` once.
+7. **Launch: `launch-check`,** when real people are about to use it, or when it has accounts, forms, uploads or payments. For those read its `references/build.md` already at step 3.
 
 ## Who wins
 
@@ -30,6 +31,7 @@ Read the project: framework, installed libraries, existing colours, fonts and co
 | Which library, scroll, clean-up | `motion-design-toolkit` |
 | Reduced motion | `motion-design-toolkit`, always on |
 | Contrast, keyboard, labels, focus, touch size | `web-design-guidelines`, also when it costs some of the look |
+| Security, limits, what may go online | `launch-check`, before everything else in this table |
 | Wording | `plain-words`, but facts and legal text stay as they are |
 
 Smallest tool first: CSS, then `kinetic.js`, then GSAP or Lenis, then a React Bits component, then WebGL. A new library needs an effect the page cannot do without.

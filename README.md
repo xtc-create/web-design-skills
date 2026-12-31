@@ -1,8 +1,8 @@
 # Web design skills
 
-Ten skills for Claude that help it build websites that look designed, move well, read well and don't break.
+Eleven skills for Claude that help it build websites and apps that look designed, move well, read well and don't break.
 
-Six are mine. Four are open-source skills by other people, kept here so one install gets you
+Seven are mine. Four are open-source skills by other people, kept here so one install gets you
 everything. Their names, licences and links are below.
 
 ## What's inside
@@ -15,6 +15,7 @@ everything. Their names, licences and links are below.
 | [`style-picker`](skills/style-picker) | 18 styles with fonts, colours and layout, from Swiss to riso print, and how to choose | me | MIT |
 | [`interface-feel`](skills/interface-feel) | Real numbers for touch, forms, waiting, errors and transitions | me | MIT |
 | [`plain-words`](skills/plain-words) | Takes the AI sound out of text, and hidden characters and names out of files | me | MIT |
+| [`launch-check`](skills/launch-check) | Before others use it: security, 20 attacks, 37 ways to break it, App Store rules, surprise bills. With tested Supabase code for report, block, word filter and limits | me | MIT |
 | [`impeccable`](skills/impeccable) | The look. 24 commands like `critique`, `typeset`, `bolder`, `polish` | [Paul Bakaus](https://github.com/pbakaus/impeccable) | Apache 2.0 |
 | [`web-design-guidelines`](skills/web-design-guidelines) | Checks your code for accessibility, forms, focus, touch and speed | [Vercel](https://github.com/vercel-labs/agent-skills) | MIT |
 | [`clone-website`](skills/clone-website) | Rebuilds a site you own (or may copy) as clean code | [JCodesMore](https://github.com/JCodesMore/ai-website-cloner-template) | MIT |
@@ -31,8 +32,8 @@ everything. Their names, licences and links are below.
 
 **Only one skill:** copy its folder from `skills/` into `~/.claude/skills/`, or into `.claude/skills/` in your project.
 
-**claude.ai:** zip one skill folder and upload it where you add skills in Settings. `img2threejs` has too many files for
-that (limit is 200), so use it in Claude Code.
+**claude.ai, also for the phone app:** open [claude.ai/plugins](https://claude.ai/plugins) in a browser → Add → Add marketplace →
+`xtc-create/web-design-skills` → add the plugin. It is saved to your account, so your phone and Claude Code have it too.
 
 ## Try it
 
@@ -43,6 +44,7 @@ that (limit is 200), so use it in Claude Code.
 - *"This text sounds like ChatGPT. Fix it."*
 - *"Why does this checkout feel cheap?"*
 - *"Check this form with web-design-guidelines."*
+- *"Run launch-check on this project and fix the worst three."*
 
 ## Good to know
 
@@ -63,5 +65,5 @@ Not copied here, get them at the source:
 
 ## Licences
 
-My six skills are [MIT](LICENSE). The other four keep their own licence, which sits in each skill's folder. What I
+My seven skills are [MIT](LICENSE). The other four keep their own licence, which sits in each skill's folder. What I
 changed in them is in [THIRD-PARTY.md](THIRD-PARTY.md).

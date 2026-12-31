@@ -1,12 +1,12 @@
 {
   "name": "web-design-skills",
   "owner": { "name": "xtc-create", "url": "https://github.com/xtc-create" },
-  "metadata": { "description": "Ten skills for building websites that look designed, move well, read well and hold up." },
+  "metadata": { "description": "Eleven skills for building websites and apps that look designed, move well, read well and hold up." },
   "plugins": [
     {
       "name": "web-design-skills",
       "source": "./",
-      "description": "Style, build, motion, words, 3D and checks for websites: website-kit, style-picker, motion-design-toolkit, kinetic-type, interface-feel, plain-words, impeccable, web-design-guidelines, clone-website, img2threejs."
+      "description": "Style, build, motion, words, 3D and launch checks for websites and apps: website-kit, style-picker, motion-design-toolkit, kinetic-type, interface-feel, plain-words, launch-check, impeccable, web-design-guidelines, clone-website, img2threejs."
     }
   ]
 }
