@@ -1,8 +1,8 @@
 # Web design skills
 
-Six skills for Claude that help it build websites that look designed, move well and don't break.
+Ten skills for Claude that help it build websites that look designed, move well, read well and don't break.
 
-Two are mine. Four are open-source skills by other people, kept here so one install gets you
+Six are mine. Four are open-source skills by other people, kept here so one install gets you
 everything. Their names, licences and links are below.
 
 ## What's inside
@@ -11,6 +11,10 @@ everything. Their names, licences and links are below.
 |---|---|---|---|
 | [`website-kit`](skills/website-kit) | Runs the others in the right order: look, build, motion, 3D, check. Start here | me | MIT |
 | [`motion-design-toolkit`](skills/motion-design-toolkit) | Smooth scroll and animation with Lenis, GSAP and React Bits, and how to fix it when it lags | me | MIT |
+| [`kinetic-type`](skills/kinetic-type) | Moving headlines, numbers and words. Small ready code, no library | me | MIT |
+| [`style-picker`](skills/style-picker) | 18 styles with fonts, colours and layout, from Swiss to riso print, and how to choose | me | MIT |
+| [`interface-feel`](skills/interface-feel) | Real numbers for touch, forms, waiting, errors and transitions | me | MIT |
+| [`plain-words`](skills/plain-words) | Takes the AI sound out of text, and hidden characters and names out of files | me | MIT |
 | [`impeccable`](skills/impeccable) | The look. 24 commands like `critique`, `typeset`, `bolder`, `polish` | [Paul Bakaus](https://github.com/pbakaus/impeccable) | Apache 2.0 |
 | [`web-design-guidelines`](skills/web-design-guidelines) | Checks your code for accessibility, forms, focus, touch and speed | [Vercel](https://github.com/vercel-labs/agent-skills) | MIT |
 | [`clone-website`](skills/clone-website) | Rebuilds a site you own (or may copy) as clean code | [JCodesMore](https://github.com/JCodesMore/ai-website-cloner-template) | MIT |
@@ -35,6 +39,9 @@ that (limit is 200), so use it in Claude Code.
 - *"Use website-kit to make a landing page for my barber shop. Dark, big type, one photo."*
 - *"Critique this page and fix the worst three things."*
 - *"Smooth scroll, and the headline comes in word by word."*
+- *"Which style fits a gin bar? Show me a safe one and a brave one."*
+- *"This text sounds like ChatGPT. Fix it."*
+- *"Why does this checkout feel cheap?"*
 - *"Check this form with web-design-guidelines."*
 
 ## Good to know
@@ -48,13 +55,13 @@ that (limit is 200), so use it in Claude Code.
 
 Not copied here, get them at the source:
 
-- [Free skills from kenisbuilding.com](https://kenisbuilding.com/resources): text animations, 58 UX principles, design
-  styles, and a skill that takes the AI sound out of writing
+- [Free skills from kenisbuilding.com](https://kenisbuilding.com/resources): his own skills on text animation, UX, styles
+  and writing. They gave me the idea to write mine on the same subjects
 - [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): style files of well-known sites to learn from
 - [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp): lets Claude see and debug your page in
   Chrome
 
 ## Licences
 
-My two skills are [MIT](LICENSE). The other four keep their own licence, which sits in each skill's folder. What I
+My six skills are [MIT](LICENSE). The other four keep their own licence, which sits in each skill's folder. What I
 changed in them is in [THIRD-PARTY.md](THIRD-PARTY.md).

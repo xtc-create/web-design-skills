@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic type, all effects</title>
+<link rel="stylesheet" href="kinetic.css">
+<style>
+  body { max-width: 900px; margin: 0 auto; padding: 32px 20px 96px; background: #f6f4ef; color: #16150f; font: 18px/1.5 system-ui, sans-serif; }
+  h1 { font-size: clamp(36px, 8vw, 76px); line-height: 1.05; margin: 0 0 32px; }
+  section { display: grid; grid-template-columns: 120px 1fr; gap: 16px; align-items: baseline; padding: 18px 0; border-top: 1px solid #16150f33; }
+  section > :last-child { font-size: 30px; font-weight: 650; }
+  button { padding: 12px 18px; border: 0; border-radius: 6px; background: #16150f; color: #fff; font: inherit; cursor: pointer; }
+</style>
+</head>
+<body>
+<h1 id="rise">Bread that is still warm at noon</h1>
+<section><code>flip</code><div id="flip">PLATFORM 9</div></section>
+<section><code>type</code><div id="type">What do you want to build?</div></section>
+<section><code>decode</code><div id="decode">Order 7F-2291 found</div></section>
+<section><code>count</code><div><span id="count" data-to="12480">12,480</span> loaves last year</div></section>
+<section><code>swap</code><div>Baked <span id="swap">by hand</span></div></section>
+<section><code>k-mark</code><div><span class="k-mark">Open on Sundays</span></div></section>
+<section><code>k-line</code><div><span class="k-line">See the whole menu</span></div></section>
+<section><code>k-strike</code><div><del class="k-strike">€4.20</del> €3.10 after five</div></section>
+<section><code>k-fill</code><div><span class="k-fill">SOURDOUGH</span></div></section>
+<p><button id="again">Play again</button></p>
+<script type="module">
+  import * as k from './kinetic.js';
+  const $ = (id) => document.getElementById(id);
+  let stop = () => {};
+  function play() {
+    stop();
+    for (const name of ['rise', 'flip', 'type', 'decode', 'count']) k[name]($(name));
+    stop = k.swap($('swap'), ['at night', 'in stone', 'by hand']);
+    for (const el of document.querySelectorAll('.k-mark, .k-line, .k-strike, .k-fill')) { el.classList.remove('k-on'); el.offsetWidth; el.classList.add('k-on'); }
+    $('again').disabled = true;
+    setTimeout(() => { $('again').disabled = false; }, 2500);
+  }
+  $('again').onclick = play;
+  play();
+</script>
+</body>
+</html>

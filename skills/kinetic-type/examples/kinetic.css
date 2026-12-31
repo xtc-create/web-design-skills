@@ -1,0 +1,28 @@
+/* Goes with kinetic.js. The k-mark, k-line, k-strike and k-fill effects start when an element gets the class k-on. */
+.k-read { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.k-word { display: inline-block; white-space: nowrap; }
+/* The padding keeps the tails of g, p and y from being cut off, the margin takes that space back. */
+.k-mask { overflow: clip; padding-block: .15em .25em; margin-block: -.15em -.25em; vertical-align: top; }
+.k-piece { display: inline-block; }
+/* Inline letters keep the kerning, so a line breaks where it breaks without the effect. */
+:is(.k-flat, .k-fixed) .k-piece { display: inline; }
+.k-stack { display: inline-grid; }
+.k-stack > * { grid-area: 1 / 1; }
+
+/* Marker behind the words. */
+.k-mark { background: linear-gradient(var(--k-ink, #ffe45c) 0 0) 0 60% / 0% 70% no-repeat; }
+/* Line that draws itself under the words. */
+.k-line { background: linear-gradient(currentColor 0 0) 0 100% / 0% .08em no-repeat; padding-bottom: .08em; }
+/* Old word struck out: <del class="k-strike">. Put the new word after it as normal text. */
+.k-strike { background: linear-gradient(currentColor 0 0) 0 55% / 0% .09em no-repeat; text-decoration: none; }
+/* Outline that fills with colour. Falls back to solid text where text-stroke is missing. */
+@supports (-webkit-text-stroke: 1px red) {
+  .k-fill { color: transparent; -webkit-text-stroke: 1px var(--k-ink, #111); background: linear-gradient(var(--k-ink, #111) 0 0) 0 0 / 0% 100% no-repeat; -webkit-background-clip: text; background-clip: text; }
+}
+.k-on:is(.k-mark, .k-line, .k-fill) { background-size: 100% var(--k-h, 100%); transition: background-size .7s cubic-bezier(.2, .7, .1, 1); }
+.k-on.k-mark { --k-h: 70%; }
+.k-on.k-line { --k-h: .08em; }
+.k-on.k-strike { background-size: 100% .09em; opacity: .65; transition: background-size .35s ease-out, opacity .35s .2s; }
+@media (prefers-reduced-motion: reduce) { .k-on { transition: none !important; } }
+/* No script at all: the old price must still look old, and the outline must still be readable. */
+@media (scripting: none) { .k-strike { text-decoration: line-through; } .k-fill { color: var(--k-ink, #111); } }

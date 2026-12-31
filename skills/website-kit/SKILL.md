@@ -6,7 +6,7 @@ license: MIT
 
 # Website kit
 
-Five skills, one job each. This one says who goes when, and who wins when two disagree.
+Nine skills, one job each. This one says who goes when, and who wins when two disagree.
 
 ## Before you start
 
@@ -14,24 +14,25 @@ Read the project: framework, installed libraries, existing colours, fonts and co
 
 ## The order
 
-1. **Look: `impeccable`.** New page: its new-work playbook. Page that exists: `critique`, then the one command that fits (`layout`, `typeset`, `colorize`, `bolder`, `quieter`). A style the person named is not up for discussion.
+1. **Look: `impeccable`.** New page: its new-work playbook. Page that exists: `critique`, then the one command that fits (`layout`, `typeset`, `colorize`, `bolder`, `quieter`). The person named a style, or can't choose one: take the recipe from `style-picker` first and give it to `impeccable`. A style the person named is not up for discussion.
 2. **Existing site to rebuild: `clone-website`.** Only for a site the person owns or may copy. Rebuild it first, then go back to step 1 for changes.
-3. **Build it still.** Everything readable and clickable with no animation at all. This version is what people with reduced motion or a slow phone get.
-4. **Motion: `motion-design-toolkit`.** Choose one moment that deserves it, usually the first screen. Then small feedback on buttons, menus and forms. Then stop.
+3. **Build it still.** Everything readable and clickable with no animation at all. This version is what people with reduced motion or a slow phone get. Write the texts with `plain-words` now, not at the end, because real text changes the layout.
+4. **Motion.** Choose one moment that deserves it, usually the first screen. Only words move: `kinetic-type`. Scrolling scenes, pinned sections or GSAP already in the project: `motion-design-toolkit`. Then small feedback on buttons, menus and forms. Then stop.
 5. **3D: `img2threejs`.** Only when the page is about an object and there is a photo of it. The procedural mode is free. Ask before the textured mode, because it uses a paid service.
-6. **Check: `web-design-guidelines`** on every file you changed. Fix what it finds, then `impeccable polish` once.
+6. **Check.** `web-design-guidelines` on every file you changed, `interface-feel` on the running page. Fix what they find, then `impeccable polish` once.
 
 ## Who wins
 
 | Question | Decided by |
 |---|---|
-| What the page looks like | The person, then the project, then `impeccable` |
-| Should this move, and for how long | `impeccable`, file `reference/animate.md` |
-| How to build the movement, which library, clean-up | `motion-design-toolkit` |
+| What the page looks like | The person, then the project, then `style-picker` if a style was chosen, then `impeccable` |
+| Should this move, and for how long | `interface-feel` for controls and screens, `kinetic-type` for words |
+| Which library, scroll, clean-up | `motion-design-toolkit` |
 | Reduced motion | `motion-design-toolkit`, always on |
 | Contrast, keyboard, labels, focus, touch size | `web-design-guidelines`, also when it costs some of the look |
+| Wording | `plain-words`, but facts and legal text stay as they are |
 
-Smallest tool first: CSS, then GSAP or Lenis, then a React Bits component, then WebGL. A new library needs an effect the page cannot do without.
+Smallest tool first: CSS, then `kinetic.js`, then GSAP or Lenis, then a React Bits component, then WebGL. A new library needs an effect the page cannot do without.
 
 ## Not allowed
 
