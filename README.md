@@ -1,0 +1,60 @@
+# Web design skills
+
+Six skills for Claude that help it build websites that look designed, move well and don't break.
+
+Two are mine. Four are open-source skills by other people, kept here so one install gets you
+everything. Their names, licences and links are below.
+
+## What's inside
+
+| Skill | What it does | By | Licence |
+|---|---|---|---|
+| [`website-kit`](skills/website-kit) | Runs the others in the right order: look, build, motion, 3D, check. Start here | me | MIT |
+| [`motion-design-toolkit`](skills/motion-design-toolkit) | Smooth scroll and animation with Lenis, GSAP and React Bits, and how to fix it when it lags | me | MIT |
+| [`impeccable`](skills/impeccable) | The look. 24 commands like `critique`, `typeset`, `bolder`, `polish` | [Paul Bakaus](https://github.com/pbakaus/impeccable) | Apache 2.0 |
+| [`web-design-guidelines`](skills/web-design-guidelines) | Checks your code for accessibility, forms, focus, touch and speed | [Vercel](https://github.com/vercel-labs/agent-skills) | MIT |
+| [`clone-website`](skills/clone-website) | Rebuilds a site you own (or may copy) as clean code | [JCodesMore](https://github.com/JCodesMore/ai-website-cloner-template) | MIT |
+| [`img2threejs`](skills/img2threejs) | Turns one photo of an object into an editable Three.js model | [img2threejs](https://github.com/img2threejs/img2threejs) | Apache 2.0 |
+
+## Install
+
+**Claude Code**, two lines:
+
+```
+/plugin marketplace add xtc-create/web-design-skills
+/plugin install web-design-skills@web-design-skills
+```
+
+**Only one skill:** copy its folder from `skills/` into `~/.claude/skills/`, or into `.claude/skills/` in your project.
+
+**claude.ai:** zip one skill folder and upload it where you add skills in Settings. `img2threejs` has too many files for
+that (limit is 200), so use it in Claude Code.
+
+## Try it
+
+- *"Use website-kit to make a landing page for my barber shop. Dark, big type, one photo."*
+- *"Critique this page and fix the worst three things."*
+- *"Smooth scroll, and the headline comes in word by word."*
+- *"Check this form with web-design-guidelines."*
+
+## Good to know
+
+- `impeccable` downloads its own small program from its GitHub releases the first time it runs, and checks the
+  checksum. It asks once about anonymous usage data. You can say no.
+- `img2threejs` has a free mode (code only) and a textured mode that uses the paid Tripo service.
+- The four borrowed skills are copies from 30 December 2026. For the newest version go to the original repo.
+
+## More worth having
+
+Not copied here, get them at the source:
+
+- [Free skills from kenisbuilding.com](https://kenisbuilding.com/resources): text animations, 58 UX principles, design
+  styles, and a skill that takes the AI sound out of writing
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md): style files of well-known sites to learn from
+- [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp): lets Claude see and debug your page in
+  Chrome
+
+## Licences
+
+My two skills are [MIT](LICENSE). The other four keep their own licence, which sits in each skill's folder. What I
+changed in them is in [THIRD-PARTY.md](THIRD-PARTY.md).
