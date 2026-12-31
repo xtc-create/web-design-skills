@@ -1,7 +1,7 @@
 {
   "name": "web-design-skills",
-  "version": "1.2.0",
-  "description": "Style, build, motion, words, 3D and launch checks for websites and apps: website-kit, style-picker, motion-design-toolkit, kinetic-type, interface-feel, plain-words, launch-check, impeccable, web-design-guidelines, clone-website, img2threejs.",
+  "version": "1.3.0",
+  "description": "Style, build, motion, words, 3D and checks for websites: website-kit, style-picker, motion-design-toolkit, kinetic-type, interface-feel, plain-words, impeccable, web-design-guidelines, clone-website, img2threejs.",
   "author": { "name": "xtc-create", "url": "https://github.com/xtc-create" },
   "homepage": "https://github.com/xtc-create/web-design-skills",
   "repository": "https://github.com/xtc-create/web-design-skills"

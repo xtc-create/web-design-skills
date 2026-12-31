@@ -6,7 +6,7 @@ license: MIT
 
 # Website kit
 
-Ten skills, one job each. This one says who goes when, and who wins when two disagree.
+Nine skills, one job each, and `launch-check`, which is its own plugin (`xtc-create/launch-check`). This one says who goes when, and who wins when two disagree.
 
 ## Before you start
 
