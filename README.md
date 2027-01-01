@@ -13,7 +13,7 @@ everything. Their names, licences and links are below.
 | [`motion-design-toolkit`](skills/motion-design-toolkit) | Smooth scroll and animation with Lenis, GSAP and React Bits, and how to fix it when it lags | me | MIT |
 | [`kinetic-type`](skills/kinetic-type) | Moving headlines, numbers and words. Small ready code, no library | me | MIT |
 | [`style-picker`](skills/style-picker) | 18 styles with fonts, colours and layout, from Swiss to riso print, and how to choose | me | MIT |
-| [`interface-feel`](skills/interface-feel) | Real numbers for touch, forms, waiting, errors and transitions | me | MIT |
+| [`interface-feel`](skills/interface-feel) | Real numbers for touch, forms, waiting, errors and transitions, and 17 small moves with code, like hold to confirm | me | MIT |
 | [`plain-words`](skills/plain-words) | Takes the AI sound out of text, and hidden characters and names out of files | me | MIT |
 | [`impeccable`](skills/impeccable) | The look. 24 commands like `critique`, `typeset`, `bolder`, `polish` | [Paul Bakaus](https://github.com/pbakaus/impeccable) | Apache 2.0 |
 | [`web-design-guidelines`](skills/web-design-guidelines) | Checks your code for accessibility, forms, focus, touch and speed | [Vercel](https://github.com/vercel-labs/agent-skills) | MIT |

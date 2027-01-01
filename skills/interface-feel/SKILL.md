@@ -1,6 +1,6 @@
 ---
 name: interface-feel
-description: Rules with real numbers for how an interface behaves - touch sizes, menus, forms, waiting, errors, undo, moving between screens, speed of transitions. Use for any screen people tap, type into or wait for, or when an app feels slow, confusing or cheap and nobody can say why.
+description: Rules with real numbers for how an interface behaves - touch sizes, menus, forms, waiting, errors, undo, moving between screens, speed of transitions, hold to confirm, shakes, ticks and other small moves. Use for any screen people tap, type into or wait for, or when an app feels slow, confusing or cheap and nobody can say why.
 license: MIT
 ---
 
@@ -14,6 +14,8 @@ Building: apply the rules and name only the choices worth talking about. Reviewi
 ## 1. Arriving: "Where am I, what can I do?"
 
 - One main action per screen, and it looks like the main action. Two equal buttons mean nobody decided.
+- A button is filled, a field has a line around it, a list is rows. If two of them look alike, the page feels off and nobody
+  can say why. The same goes for round and square corners mixed in one place.
 - Things that belong together stand closer to each other than to anything else. 8 px within, 24 px around is a good
   start. If you need a line or a box to show what belongs together, the gaps are wrong.
 - Put things where people know them from other apps. Search is at the top, the basket top right, settings behind the
@@ -96,6 +98,13 @@ Building: apply the rules and name only the choices worth talking about. Reviewi
 - A tap during a movement counts at once. Never lock the screen for an animation.
 - When a value changes without a tap, mark it briefly, or nobody sees it.
 - With reduced motion, fade instead of slide. Don't take away the feedback.
+
+### Small moves
+
+Spinner that turns into a tick, hold or slide to confirm, a shake for no, a heart that pops, "Copied", progress that
+connects, grey shapes that fade into the content: which one fits which moment, with the numbers, is in
+[references/small-moves.md](references/small-moves.md). Working code without a library is in
+[examples/small-moves.html](examples/small-moves.html).
 
 ## 8. Finishing: "Did it work?"
 
